@@ -13,6 +13,8 @@
         <item code="1#NOMBRE#N" algoitem="N EST_DU_TYPE NOMBRE"/>
         <item code="1#LISTE#B" algoitem="B EST_DU_TYPE LISTE"/>
         <item code="1#LISTE#C" algoitem="C EST_DU_TYPE LISTE"/>
+        <item code="1#NOMBRE#somme" algoitem="somme EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#moyenne" algoitem="moyenne EST_DU_TYPE NOMBRE"/>
     </item>
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
         <item code="4#Donner le nombre des éléments pour les tableaux A et B#1" algoitem="AFFICHER &quot;Donner le nombre des éléments pour les tableaux A et B&quot;"/>
@@ -64,6 +66,17 @@
             <item code="14#finpour" algoitem="FIN_POUR"/>
         </item>
         <item code="4##1" algoitem="AFFICHER &quot;&quot;"/>
+        <item code="5#somme#0#pasliste" algoitem="somme PREND_LA_VALEUR 0"/>
+        <item code="12#indice#1#N" algoitem="POUR indice ALLANT_DE 1 A N">
+            <item code="13#debutpour" algoitem="DEBUT_POUR"/>
+            <item code="5#somme#somme + C[indice]#pasliste" algoitem="somme PREND_LA_VALEUR somme + C[indice]"/>
+            <item code="14#finpour" algoitem="FIN_POUR"/>
+        </item>
+        <item code="5#moyenne#somme/N#pasliste" algoitem="moyenne PREND_LA_VALEUR somme/N"/>
+        <item code="4#Somme des éléments de C :#0" algoitem="AFFICHER &quot;Somme des éléments de C :&quot;"/>
+        <item code="3#somme#1#pasliste" algoitem="AFFICHER somme"/>
+        <item code="4#Moyenne des éléments de C :#0" algoitem="AFFICHER &quot;Moyenne des éléments de C :&quot;"/>
+        <item code="3#moyenne#1#pasliste" algoitem="AFFICHER moyenne"/>
     </item>
     <item code="102#finalgo" algoitem="FIN_ALGORITHME"/>
 </Algo>
