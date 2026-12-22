@@ -17,6 +17,12 @@
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
         <item code="4#Donner le nombre des éléments pour les tableaux A et B#1" algoitem="AFFICHER &quot;Donner le nombre des éléments pour les tableaux A et B&quot;"/>
         <item code="2#N#pasliste" algoitem="LIRE N"/>
+        <item code="15#N&lt;1 OU N!=floor(N)" algoitem="TANT_QUE (N&lt;1 OU N!=floor(N)) FAIRE">
+            <item code="16#debuttantque" algoitem="DEBUT_TANT_QUE"/>
+            <item code="4#Erreur : saisir un entier supérieur ou égal à 1#1" algoitem="AFFICHER &quot;Erreur : saisir un entier supérieur ou égal à 1&quot;"/>
+            <item code="2#N#pasliste" algoitem="LIRE N"/>
+            <item code="17#fintantque" algoitem="FIN_TANT_QUE"/>
+        </item>
         <item code="12#indice#1#N" algoitem="POUR indice ALLANT_DE 1 A N">
             <item code="13#debutpour" algoitem="DEBUT_POUR"/>
             <item code="4#Donner un élément du tableau A :#1" algoitem="AFFICHER &quot;Donner un élément du tableau A :&quot;"/>
