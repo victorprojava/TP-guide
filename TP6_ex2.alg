@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description texte="" courant="AFFICHER C[indice]"/>
+    <description courant="FIN_ALGORITHME" texte=""/>
     <extension extnom="inactif"/>
-    <fonction fctcode="" fctetat="inactif"/>
-    <F2 F2lignes="" F2para="" F2defaut="" F2etat="inactif"/>
-    <repere repetat="inactif" repcode="-10#10#-10#10#2#2"/>
-    <param arrondiAuto="vrai" totalBoucles="5000000" epaisseurLigne="2" nbDecimales="8" epaisseurPoint="2" maxBoucle="500000" totalAffichages="1000"/>
+    <fonction fctetat="inactif" fctcode=""/>
+    <F2 F2etat="inactif" F2defaut="" F2lignes="" F2para=""/>
+    <repere repcode="-10#10#-10#10#2#2" repetat="inactif"/>
+    <param epaisseurPoint="2" arrondiAuto="vrai" maxBoucle="500000" nbDecimales="8" totalBoucles="5000000" totalAffichages="1000" epaisseurLigne="2"/>
     <item code="200#declarationfonctions" algoitem="FONCTIONS_UTILISEES"/>
     <item code="100#declarationsvariables" algoitem="VARIABLES">
         <item code="1#LISTE#A" algoitem="A EST_DU_TYPE LISTE"/>
@@ -15,44 +15,49 @@
         <item code="1#LISTE#C" algoitem="C EST_DU_TYPE LISTE"/>
     </item>
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
-        <item code="4#Donner le nombre des éléments pour les tableaux A et B#0" algoitem="AFFICHER &quot;Donner le nombre des éléments pour les tableaux A et B&quot;"/>
+        <item code="4#Donner le nombre des éléments pour les tableaux A et B#1" algoitem="AFFICHER &quot;Donner le nombre des éléments pour les tableaux A et B&quot;"/>
         <item code="2#N#pasliste" algoitem="LIRE N"/>
         <item code="12#indice#1#N" algoitem="POUR indice ALLANT_DE 1 A N">
             <item code="13#debutpour" algoitem="DEBUT_POUR"/>
-            <item code="4#donner un élément :#0" algoitem="AFFICHER &quot;donner un élément :&quot;"/>
+            <item code="4#Donner un élément du tableau A :#1" algoitem="AFFICHER &quot;Donner un élément du tableau A :&quot;"/>
             <item code="2#A#indice" algoitem="LIRE A[indice]"/>
             <item code="14#finpour" algoitem="FIN_POUR"/>
         </item>
         <item code="12#indice#1#N" algoitem="POUR indice ALLANT_DE 1 A N">
             <item code="13#debutpour" algoitem="DEBUT_POUR"/>
-            <item code="4#donner un élément :#0" algoitem="AFFICHER &quot;donner un élément :&quot;"/>
+            <item code="4#Donner un élément du tableau B :#1" algoitem="AFFICHER &quot;Donner un élément du tableau B :&quot;"/>
             <item code="2#B#indice" algoitem="LIRE B[indice]"/>
             <item code="14#finpour" algoitem="FIN_POUR"/>
         </item>
-        <item code="4#Votre tableau est:#0" algoitem="AFFICHER &quot;Votre tableau est:&quot;"/>
         <item code="12#indice#1#N" algoitem="POUR indice ALLANT_DE 1 A N">
             <item code="13#debutpour" algoitem="DEBUT_POUR"/>
             <item code="5#C#A[indice] + B[indice]#indice" algoitem="C[indice] PREND_LA_VALEUR A[indice] + B[indice]"/>
             <item code="14#finpour" algoitem="FIN_POUR"/>
         </item>
+        <item code="4#Tableau A :#1" algoitem="AFFICHER &quot;Tableau A :&quot;"/>
         <item code="12#indice#1#N" algoitem="POUR indice ALLANT_DE 1 A N">
             <item code="13#debutpour" algoitem="DEBUT_POUR"/>
             <item code="3#A#0#indice" algoitem="AFFICHER A[indice]"/>
             <item code="4# #0" algoitem="AFFICHER &quot; &quot;"/>
             <item code="14#finpour" algoitem="FIN_POUR"/>
         </item>
+        <item code="4##1" algoitem="AFFICHER &quot;&quot;"/>
+        <item code="4#Tableau B :#1" algoitem="AFFICHER &quot;Tableau B :&quot;"/>
         <item code="12#indice#1#N" algoitem="POUR indice ALLANT_DE 1 A N">
             <item code="13#debutpour" algoitem="DEBUT_POUR"/>
-            <item code="3#B#1#indice" algoitem="AFFICHER B[indice]"/>
+            <item code="3#B#0#indice" algoitem="AFFICHER B[indice]"/>
             <item code="4# #0" algoitem="AFFICHER &quot; &quot;"/>
             <item code="14#finpour" algoitem="FIN_POUR"/>
         </item>
+        <item code="4##1" algoitem="AFFICHER &quot;&quot;"/>
+        <item code="4#Tableau C = A + B :#1" algoitem="AFFICHER &quot;Tableau C = A + B :&quot;"/>
         <item code="12#indice#1#N" algoitem="POUR indice ALLANT_DE 1 A N">
             <item code="13#debutpour" algoitem="DEBUT_POUR"/>
-            <item code="3#C#1#indice" algoitem="AFFICHER C[indice]"/>
+            <item code="3#C#0#indice" algoitem="AFFICHER C[indice]"/>
             <item code="4# #0" algoitem="AFFICHER &quot; &quot;"/>
             <item code="14#finpour" algoitem="FIN_POUR"/>
         </item>
+        <item code="4##1" algoitem="AFFICHER &quot;&quot;"/>
     </item>
     <item code="102#finalgo" algoitem="FIN_ALGORITHME"/>
 </Algo>
