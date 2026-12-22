@@ -15,6 +15,7 @@
         <item code="1#LISTE#C" algoitem="C EST_DU_TYPE LISTE"/>
         <item code="1#NOMBRE#somme" algoitem="somme EST_DU_TYPE NOMBRE"/>
         <item code="1#NOMBRE#moyenne" algoitem="moyenne EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#maximum" algoitem="maximum EST_DU_TYPE NOMBRE"/>
     </item>
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
         <item code="4#Donner le nombre des éléments pour les tableaux A et B#1" algoitem="AFFICHER &quot;Donner le nombre des éléments pour les tableaux A et B&quot;"/>
@@ -77,6 +78,18 @@
         <item code="3#somme#1#pasliste" algoitem="AFFICHER somme"/>
         <item code="4#Moyenne des éléments de C :#0" algoitem="AFFICHER &quot;Moyenne des éléments de C :&quot;"/>
         <item code="3#moyenne#1#pasliste" algoitem="AFFICHER moyenne"/>
+        <item code="5#maximum#C[1]#pasliste" algoitem="maximum PREND_LA_VALEUR C[1]"/>
+        <item code="12#indice#1#N" algoitem="POUR indice ALLANT_DE 1 A N">
+            <item code="13#debutpour" algoitem="DEBUT_POUR"/>
+            <item code="6#C[indice]>maximum" algoitem="SI (C[indice]>maximum) ALORS">
+                <item code="7#debutsi" algoitem="DEBUT_SI"/>
+                <item code="5#maximum#C[indice]#pasliste" algoitem="maximum PREND_LA_VALEUR C[indice]"/>
+                <item code="8#finsi" algoitem="FIN_SI"/>
+            </item>
+            <item code="14#finpour" algoitem="FIN_POUR"/>
+        </item>
+        <item code="4#Maximum du tableau C :#0" algoitem="AFFICHER &quot;Maximum du tableau C :&quot;"/>
+        <item code="3#maximum#1#pasliste" algoitem="AFFICHER maximum"/>
     </item>
     <item code="102#finalgo" algoitem="FIN_ALGORITHME"/>
 </Algo>
